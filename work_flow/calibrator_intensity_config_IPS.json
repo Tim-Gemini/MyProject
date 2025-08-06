@@ -1,0 +1,17 @@
+{
+    "SVM":{
+        "bank_num":1,
+        "hi_res_file_format":"Intensity_TxOFF_ave.csv",
+        "hi_res_tx_on_file_format":"Intensity_TxON_ave.csv",
+        "rx_file_format":"Intensity_TxOFF_mean_pdc_Flipud.csv",
+        "rx_tx_on_file_format":"Intensity_TxON_mean_pdc_Flipud.csv"
+    },
+    "MP_COORDINATE":{
+        "mp_convert":{
+            "base_line":-4.85,
+            "focal_length":2.229,
+            "target_distance":1000,
+            "converting_distance":10000
+        }
+    }
+}

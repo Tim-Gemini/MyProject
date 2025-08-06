@@ -1,0 +1,19 @@
+{
+    "SVM":{
+        "bank_num":12,
+        "hi_res_file_format":"FullScan_TxOFF_ave.csv",
+        "hi_res_tx_on_file_format":"FullScan_Bank{:02d}_ave.csv",
+        "rx_file_format":"TxOFF_mean_pdc_fullscan_Flipud.csv",
+        "rx_tx_on_file_format":"Bank{:02d}_mean_pdc_fullscan_Flipud.csv"
+    },
+    "MP_COORDINATE":{
+        "rx_file_format":"TxOFF_mean_pdc_fullscan.csv",
+        "rx_tx_on_file_format":"Bank*_mean_pdc_fullscan.csv",
+        "mp_convert":{
+            "base_line":-4.15,
+            "focal_length":1.31,
+            "target_distance":600,
+            "converting_distance":10000
+        }
+    }
+}
